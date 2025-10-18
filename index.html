@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aurelius - Discover New Worlds & Build the Future</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400&display=swap" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600&display=swap" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" />
+    <link rel="stylesheet" href="index.css" />
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+  </head>
+  <body>
+    <main class="main-container">
+      <div class="overlay-gradient" aria-hidden="true"></div>
+      
+      <header class="masthead">
+        <nav class="header" role="navigation" aria-label="Main navigation">
+          <div class="logo">
+            <div class="three-triangles" aria-hidden="true"></div>
+            <span class="brand-name">Aurelius</span>
+          </div>
+          
+          <button class="mobile-menu-toggle" aria-label="Toggle mobile menu" aria-expanded="false">
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+          </button>
+          
+          <ul class="nav-menu" role="menubar">
+            <li role="none"><a href="#home" class="nav-link active" role="menuitem">Home</a></li>
+            <li role="none"><a href="#how-it-works" class="nav-link" role="menuitem">How it works</a></li>
+            <li role="none"><a href="#trending" class="nav-link" role="menuitem">Trending</a></li>
+            <li role="none"><a href="#features" class="nav-link" role="menuitem">Features</a></li>
+            <li role="none"><a href="#faqs" class="nav-link" role="menuitem">FAQs</a></li>
+          </ul>
+          
+          <button class="cta-button" type="button">
+            <span class="cta-text">Try for free</span>
+          </button>
+        </nav>
+      </header>
+      
+      <section class="hero-section" aria-labelledby="hero-heading">
+        <div class="hero-content">
+          <div class="hero-text">
+            <div class="announcement-pill">
+              <div class="pill-badge">
+                <span class="badge-text">New</span>
+              </div>
+              <div class="pill-content">
+                <span class="announcement-text">Grab A Ticket To Our Launch Event</span>
+                <div class="chevron-icon" aria-hidden="true"></div>
+              </div>
+            </div>
+            
+            <div class="hero-intro">
+              <h1 id="hero-heading" class="hero-title">
+                Discover New Worlds & Build the Future You Imagine
+              </h1>
+              <p class="hero-description">
+                From concept to creation, we give you the tools, vision, and
+                technology to transform big ideas into realities that push the
+                boundaries of what's possible.
+              </p>
+            </div>
+          </div>
+          
+          <div class="hero-actions">
+            <button class="primary-button" type="button">
+              <span class="button-text">Start Your Journey</span>
+            </button>
+            <button class="secondary-button" type="button">
+              <span class="button-text">See How It Works</span>
+              <div class="forward-icon" aria-hidden="true"></div>
+            </button>
+          </div>
+        </div>
+      </section>
+      
+      <section class="social-proof-section" aria-labelledby="social-proof-heading">
+        <div class="social-proof">
+          <h2 id="social-proof-heading" class="social-proof-title">
+            Trusted by leading brands that you love the most
+          </h2>
+          <div class="brand-logos">
+            <div class="brand-logo stripe-logo" aria-label="Stripe"></div>
+            <div class="brand-logo openai-logo" aria-label="OpenAI"></div>
+            <div class="brand-logo coinbase-logo" aria-label="Coinbase">
+              <div class="coinbase-vector"></div>
+            </div>
+            <div class="brand-logo premier-league-logo" aria-label="Premier League"></div>
+            <div class="brand-logo dropbox-logo" aria-label="Dropbox"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script>
+      // Mobile menu toggle functionality
+      const mobileMenuToggle = document.querySelector('.mobile-menu-toggle');
+      const navMenu = document.querySelector('.nav-menu');
+      
+      mobileMenuToggle.addEventListener('click', () => {
+        const isExpanded = mobileMenuToggle.getAttribute('aria-expanded') === 'true';
+        mobileMenuToggle.setAttribute('aria-expanded', !isExpanded);
+        navMenu.classList.toggle('active');
+        document.body.classList.toggle('menu-open');
+      });
+
+      // Close mobile menu when clicking on nav links
+      const navLinks = document.querySelectorAll('.nav-link');
+      navLinks.forEach(link => {
+        link.addEventListener('click', () => {
+          mobileMenuToggle.setAttribute('aria-expanded', 'false');
+          navMenu.classList.remove('active');
+          document.body.classList.remove('menu-open');
+        });
+      });
+
+      // Close mobile menu when clicking outside
+      document.addEventListener('click', (e) => {
+        if (!e.target.closest('.header')) {
+          mobileMenuToggle.setAttribute('aria-expanded', 'false');
+          navMenu.classList.remove('active');
+          document.body.classList.remove('menu-open');
+        }
+      });
+    </script>
+  </body>
+</html>
