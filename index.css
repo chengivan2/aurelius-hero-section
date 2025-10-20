@@ -1,32 +1,33 @@
 :root {
-  --font-primary: Poppins, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Ubuntu, "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-primary: Poppins, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, sans-serif;
   --font-brand: "Playfair Display", serif;
   --font-nav: "Plus Jakarta Sans", sans-serif;
-  
+
   --color-white: #ffffff;
   --color-white-88: rgba(255, 255, 255, 0.88);
   --color-black: #000000;
   --color-accent: #f18f08;
   --color-accent-shadow: rgba(238, 171, 79, 0.5);
-  
+
   --glass-bg: rgba(136, 136, 136, 0.4);
   --glass-bg-dark: rgba(26, 26, 26, 0.63);
   --glass-bg-medium: rgba(60, 60, 60, 0.8);
   --glass-bg-light: rgba(140, 140, 140, 0.6);
-  
+
   --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.25);
   --shadow-md: 0 4px 4px rgba(0, 0, 0, 0.25);
   --shadow-lg: 0 3px 40px rgba(245, 245, 245, 0.25);
   --shadow-text: 0 2px 4px rgba(0, 0, 0, 0.25);
-  
+
   --blur-sm: blur(10px);
   --blur-md: blur(20px);
   --blur-lg: blur(40px);
-  
+
   --border-radius-sm: 6px;
   --border-radius-md: 18px;
   --border-radius-full: 9999px;
-  
+
   --spacing-xs: 0.25rem;
   --spacing-sm: 0.5rem;
   --spacing-md: 1rem;
@@ -34,7 +35,7 @@
   --spacing-xl: 2rem;
   --spacing-2xl: 2.5rem;
   --spacing-3xl: 3.75rem;
-  
+
   --container-max-width: 1440px;
   --content-max-width: 828px;
   --header-max-width: 705px;
@@ -92,7 +93,8 @@ a {
   margin: 0 auto;
   display: flex;
   flex-direction: column;
-  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-10-17/6H3BJpzAuC.png) no-repeat center;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-10-17/6H3BJpzAuC.png)
+    no-repeat center;
   background-size: cover;
   overflow: hidden;
 }
@@ -103,7 +105,8 @@ a {
   left: 0;
   right: 0;
   bottom: 0;
-  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-10-17/eSUEjKYPv1.png) no-repeat center;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-10-17/eSUEjKYPv1.png)
+    no-repeat center;
   background-size: cover;
   pointer-events: none;
 }
@@ -112,7 +115,8 @@ a {
 .masthead {
   position: relative;
   z-index: 10;
-  padding: clamp(var(--spacing-md), 3vw, var(--spacing-2xl)) clamp(var(--spacing-lg), 5vw, 6.25rem);
+  padding: clamp(var(--spacing-md), 3vw, var(--spacing-2xl))
+    clamp(var(--spacing-lg), 5vw, 6.25rem);
 }
 
 .header {
@@ -141,7 +145,8 @@ a {
 .three-triangles {
   width: clamp(20px, 3vw, 27px);
   height: clamp(20px, 3vw, 27px);
-  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-10-17/BU7ZLgdy3u.png) no-repeat center;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-10-17/BU7ZLgdy3u.png)
+    no-repeat center;
   background-size: contain;
   flex-shrink: 0;
 }
@@ -259,7 +264,8 @@ a {
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: clamp(var(--spacing-xl), 5vw, var(--spacing-3xl)) clamp(var(--spacing-lg), 5vw, 6.25rem);
+  padding: clamp(var(--spacing-xl), 5vw, var(--spacing-3xl))
+    clamp(var(--spacing-lg), 5vw, 6.25rem);
 }
 
 .hero-content {
@@ -333,7 +339,8 @@ a {
 .chevron-icon {
   width: 15px;
   height: 15px;
-  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-10-17/5DPZ5Qxs4H.png) no-repeat center;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-10-17/5DPZ5Qxs4H.png)
+    no-repeat center;
   background-size: contain;
   flex-shrink: 0;
 }
@@ -443,7 +450,8 @@ a {
 .forward-icon {
   width: 20px;
   height: 20px;
-  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-10-17/HbOWuynk1w.png) no-repeat center;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-10-17/HbOWuynk1w.png)
+    no-repeat center;
   background-size: contain;
   flex-shrink: 0;
 }
@@ -452,7 +460,8 @@ a {
 .social-proof-section {
   position: relative;
   z-index: 5;
-  padding: clamp(var(--spacing-md), 3vw, var(--spacing-xl)) clamp(var(--spacing-lg), 5vw, 6.25rem);
+  padding: clamp(var(--spacing-md), 3vw, var(--spacing-xl))
+    clamp(var(--spacing-lg), 5vw, 6.25rem);
 }
 
 .social-proof {
@@ -496,14 +505,16 @@ a {
 .stripe-logo {
   width: clamp(60px, 8vw, 100px);
   height: clamp(25px, 4vw, 41px);
-  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-10-17/4otXpFOagS.png) no-repeat center;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-10-17/4otXpFOagS.png)
+    no-repeat center;
   background-size: contain;
 }
 
 .openai-logo {
   width: clamp(89px, 12vw, 148px);
   height: clamp(24px, 4vw, 40px);
-  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-10-17/Oc3rn3qQVJ.png) no-repeat center;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-10-17/Oc3rn3qQVJ.png)
+    no-repeat center;
   background-size: contain;
 }
 
@@ -516,21 +527,24 @@ a {
 .coinbase-vector {
   width: 100%;
   height: 100%;
-  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-10-17/YejRsXNvFx.png) no-repeat center;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-10-17/YejRsXNvFx.png)
+    no-repeat center;
   background-size: contain;
 }
 
 .premier-league-logo {
   width: clamp(48px, 6vw, 80px);
   height: clamp(48px, 6vw, 80px);
-  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-10-17/2zD6b25uUN.png) no-repeat center;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-10-17/2zD6b25uUN.png)
+    no-repeat center;
   background-size: contain;
 }
 
 .dropbox-logo {
   width: clamp(88px, 12vw, 147px);
   height: clamp(24px, 4vw, 40px);
-  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-10-17/yybMJ2OyhY.png) no-repeat center;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-10-17/yybMJ2OyhY.png)
+    no-repeat center;
   background-size: contain;
 }
 
@@ -539,7 +553,7 @@ a {
   .mobile-menu-toggle {
     display: flex;
   }
-  
+
   .nav-menu {
     position: fixed;
     top: 0;
@@ -557,41 +571,41 @@ a {
     z-index: 10;
     height: 100vh;
   }
-  
+
   .nav-menu.active {
     transform: translateX(0);
   }
-  
+
   .nav-link {
     font-size: 1.25rem;
     padding: var(--spacing-md);
   }
-  
+
   .header {
     gap: var(--spacing-md);
   }
-  
+
   .hero-actions {
     flex-direction: column;
     gap: var(--spacing-lg);
   }
-  
+
   .primary-button,
   .secondary-button {
     width: 100%;
     max-width: 280px;
   }
-  
+
   .brand-logos {
     gap: var(--spacing-lg);
   }
-  
+
   .announcement-pill {
     max-width: 90%;
   }
-  
+
   .announcement-text {
-    font-size: 0.6rem;
+    font-size: 0.5rem;
   }
 }
 
@@ -599,28 +613,28 @@ a {
   .masthead {
     padding: var(--spacing-md) var(--spacing-md);
   }
-  
+
   .hero-section {
     padding: var(--spacing-xl) var(--spacing-md);
   }
-  
+
   .social-proof-section {
     padding: var(--spacing-lg) var(--spacing-md);
   }
-  
+
   .header {
     padding: 0.5rem 0.75rem;
   }
-  
+
   .brand-logos {
     flex-direction: column;
     gap: var(--spacing-lg);
   }
-  
+
   .hero-title {
     font-size: 1.75rem;
   }
-  
+
   .hero-description {
     font-size: 0.9rem;
   }
@@ -654,7 +668,7 @@ body.menu-open {
   .header {
     border-width: 2px;
   }
-  
+
   .primary-button,
   .secondary-button {
     border-width: 2px;
